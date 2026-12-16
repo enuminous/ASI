@@ -1,0 +1,87 @@
+# ASI — Research Programme
+
+**A research programme toward capable, coherent, corrigible, and accountable superintelligent systems.**
+
+- **Repository:** `enuminous/ASI`
+- **Programme status:** Foundational charter and research plan
+- **Version:** 0.1.0
+- **Initiated:** 2026-12-16
+- **Stewardship:** Monolithic LLC / EFMW research
+- **Conceptual relationships:** Integrates selected research directions from EFMW, NEWKIN-EPI-001, ORION, TriSphere, Principals, and related work. Their authorship and provenance remain distinct.
+
+> **North star:** Develop and rigorously evaluate the scientific, technical, and governance foundations for systems that could exceed human capabilities across a broad range of domains while remaining understandable, corrigible, evidence-responsive, and accountable.
+
+This repository establishes the programme. It does **not** claim that superintelligence has been achieved, that the proposed architecture is complete, or that the component projects have been validated as one system.
+
+## Start here
+
+1. [Programme Charter](CHARTER.md) — mission, scope, assumptions, non-goals, and principles.
+2. [Research Architecture](ARCHITECTURE.md) — proposed layers, interfaces, and dependencies.
+3. [Research Roadmap](ROADMAP.md) — staged milestones and evidence gates.
+4. [Workstreams](WORKSTREAMS.md) — coordinated research areas and deliverables.
+5. [Research and Evidence Standards](RESEARCH_STANDARDS.md) — claim states, provenance, reproducibility, and review.
+6. [Safety and Governance Case](SAFETY_CASE.md) — threat model, authority boundaries, and release gates.
+7. [Initial Experiments](experiments/README.md) — first bounded empirical programme.
+
+## Programme thesis
+
+Capability alone is not a sufficient objective. A system that becomes more capable must also improve its ability to:
+- represent what it knows and does not know;
+- preserve provenance, uncertainty, disagreement, and revision history;
+- detect and correct errors, including correlated errors across models;
+- remain corrigible under distribution shift, pressure, and increasing capability;
+- distinguish technical capability from legitimate authority;
+- expose decisions to independent evaluation and meaningful challenge.
+
+The programme treats these as research hypotheses and engineering requirements to be tested—not as properties already established by naming an architecture.
+
+## Core research question
+
+**Can we develop systems whose general problem-solving capability grows while their epistemic reliability, corrigibility, interpretability, and accountability remain measurable and robust?**
+
+## First priority
+
+Establish a credible empirical baseline. The first integrated pilot will build on NEWKIN-EPI-001 and compare:
+- a single-model baseline;
+- independent multi-model assessment;
+- multi-model assessment with structured adversarial examination and evidence-ledger controls.
+
+The evaluation will use frozen tasks, blinded scoring where feasible, independent adjudication, preregistered metrics, and explicit reporting of negative results. Agreement is not ground truth.
+
+## Status vocabulary
+
+- **PROPOSED** — design or hypothesis, not implemented.
+- **IMPLEMENTED** — code or procedure exists; effectiveness not established.
+- **TESTED** — a defined test was executed; scope and result must be reported.
+- **REPLICATED** — an independent party reproduced the result.
+- **VALIDATED** — evidence supports the stated claim within a defined scope.
+- **UNRESOLVED** — evidence is insufficient, conflicting, or incomplete.
+- **RETIRED** — superseded or abandoned with provenance preserved.
+
+No status is upgraded by rhetoric, model consensus, or publication alone.
+
+## Repository map
+
+```
+.
+├── README.md
+├── CHARTER.md
+├── ARCHITECTURE.md
+├── ROADMAP.md
+├── WORKSTREAMS.md
+├── RESEARCH_STANDARDS.md
+├── SAFETY_CASE.md
+└── experiments/
+    └── README.md
+```
+
+## Attribution and provenance
+
+- EFMW and Monolithic LLC research contributions are attributed to Matthew Chenoweth Wright / Monolithic LLC, with AI assistance disclosed where applicable.
+- NEWKIN-EPI-001 is a Monolithic/EFMW technical extension and pilot proposal; the underlying NewKin Council, Ghost Rider, Watermelon, and ECHOSpiral conceptual architectures are attributed to A. Beth Jones / TGS:ATE / ORION. No endorsement or approval is implied.
+- ORION and TriSphere conceptual origins are attributed to A. Beth Jones / TGS:ATE / ORION. This programme may investigate formal and computational correspondences without claiming authorship, approval, or physical validation of those source concepts.
+- Each imported method, dataset, paper, implementation, and external contribution must retain its own source, author, license, and validation status.
+
+## Contribution rule
+
+Every material claim must be traceable to a source, a derivation, an executable test, or a clearly labelled hypothesis. Every experiment must state what would count as failure. Safety constraints apply to research infrastructure as well as deployed systems.
