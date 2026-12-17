@@ -44,7 +44,7 @@ The control plane must not depend solely on the model it governs.
 ## Research lineage
 
 - **EFMW:** candidate formal assurance and bounded verification methods.
-- **RSI / MillieComplex:** bounded recursive strategy improvement; current synthetic demonstration does not modify foundation-model weights or establish AGI.
+- **RSI / MillieComplex:** the existing implementation lives in [enuminous/RSI](https://github.com/enuminous/RSI). It contains the bounded recursive strategy-improvement prototype, synthetic demonstration, replay controls, and RSI-SYNTH-001 protocol. ASI's RSI-EVAL-002 is the successor evaluation programme, not a duplicate implementation. Current code does not modify foundation-model weights or establish AGI.
 - **Monolithic Zoo:** adversarial test families and reproducibility practices.
 - **NEWKIN-EPI-001:** epistemic ledger, independent assessment, adversarial challenge, and cross-system convergence protocol.
 - **Principals:** proposed authority and accountability framework for autonomous agents.
