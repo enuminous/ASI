@@ -28,7 +28,7 @@ A control plane spans all layers:
 
 The control plane must not depend solely on the model it governs.
 
-## Proposed interfaces
+## Cross-cutting context and consequence review\n\nA proposed four-question review (FEEL, BENEFIT, MISSING, FRIEND) examines emotional pressure, incentives, omissions, and effects on affected people. It is intended as a context layer before evidence adjudication and consequential authorization, not as a truth test or automated ethical verdict. Its source attribution is recorded in [ASI-ETHICS-001](experiments/ASI-ETHICS-001/PROTOCOL.md): Beth Jones / ORION / TGS:ATE, with credit to @4thgrade.enthusiast and the Whole Story Project. This technical translation remains proposed and unvalidated.\n\n## Proposed interfaces
 
 | Interface | Required contract |
 |---|---|
