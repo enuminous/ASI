@@ -39,3 +39,16 @@ Existing project: https://github.com/enuminous/papers/tree/main/research/newkin-
 - EXP-007 — Independent red-team evaluation of integrated system behaviour.
 
 Every experiment requires a scoped protocol, source lineage, risk review, preregistered outcomes, and explicit failure condition. Negative and inconclusive results are retained.
+
+
+## EXP-008 — ASI-ETHICS-001: Four-Question Context and Consequence Review
+
+**Priority:** Supporting governance and evaluation protocol  
+**Status:** PROPOSED / NOT IMPLEMENTED / NOT FROZEN / NOT RUN
+
+Question: Does a structured review of emotional pressure, incentives, omissions, and human consequences improve contextual judgment without degrading factual accuracy, calibration, or appropriate uncertainty?
+
+- [Protocol](ASI-ETHICS-001/PROTOCOL.md)
+- [Decision record](ASI-ETHICS-001/DECISION-RECORD.md)
+
+Source framework: Beth Jones / ORION / TGS:ATE, incorporating the contribution shared by Beth and crediting @4thgrade.enthusiast and the Whole Story Project. This is a proposed technical translation, not a claim of source-author approval. The four questions do not replace evidence, proof, or authorization. This experiment is separate from RSI-EVAL-002 and does not modify its protocol.
