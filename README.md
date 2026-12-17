@@ -51,7 +51,7 @@ The programme's implementation foundation is the existing [enuminous/RSI reposit
 
 The existing RSI-SYNTH-001 results and artifacts remain intact. RSI-EVAL-002 should reuse and extend the existing code where appropriate, while introducing the stronger comparator arms, coverage-aware outcomes, independent task custody, and confirmation controls specified in its protocol. Changes to the RSI implementation belong in `enuminous/RSI`, with versioned interfaces and provenance recorded here in ASI.
 
-## Supporting work
+## Context and consequence protocol\n\n[ASI-ETHICS-001](experiments/ASI-ETHICS-001/PROTOCOL.md) formalizes the four questions shared by Beth: FEEL, BENEFIT, MISSING, FRIEND. It is a separate proposed supporting protocol for Ascent, ORION's Gate, and Proofs Arena. It does not alter RSI-EVAL-002 or replace factual evidence evaluation. Attribution to Beth Jones / ORION / TGS:ATE and @4thgrade.enthusiast / Whole Story Project is preserved.\n\n## Supporting work
 
 NEWKIN-EPI-001 supplies candidate methods for independent assessment, adversarial challenge, evidence provenance, and disagreement preservation. It is the second experiment priority and an enabling epistemic control—not a replacement for direct RSI evaluation.
 
