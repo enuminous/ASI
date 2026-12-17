@@ -12,7 +12,7 @@ Establish charter, architecture, workstream register, claim ledger, provenance r
 
 ## Phase 1 — RSI-EVAL-002: bounded recursive self-improvement
 
-Test whether iterative modification and reuse of an inspectable problem-solving strategy yields useful held-out improvements beyond strong conventional alternatives.
+Build on the existing [enuminous/RSI implementation](https://github.com/enuminous/RSI), preserving RSI-SYNTH-001 and its frozen artifacts. Extend that implementation under a new, separately versioned experiment rather than duplicating it in ASI. Test whether iterative modification and reuse of an inspectable problem-solving strategy yields useful held-out improvements beyond strong conventional alternatives.
 
 Compare frozen baseline, recursive improvement, matched-budget random search, conventional nonrecursive optimization, and coverage/ceiling controls. Synthetic tasks are for mechanism debugging only; confirmation requires independently curated, sealed evidence families.
 
