@@ -39,14 +39,15 @@ The programme treats these as research hypotheses and engineering requirements t
 
 **Can we develop systems whose general problem-solving capability grows while their epistemic reliability, corrigibility, interpretability, and accountability remain measurable and robust?**
 
-## First priority
+## First experiment: RSI-EVAL-002
 
-Establish a credible empirical baseline. The first integrated pilot will build on NEWKIN-EPI-001 and compare:
-- a single-model baseline;
-- independent multi-model assessment;
-- multi-model assessment with structured adversarial examination and evidence-ledger controls.
+The first ASI experiment tests whether a bounded recursive procedure that modifies and reuses its own problem-solving strategy can improve held-out performance beyond a frozen baseline, matched-budget random search, and strong conventional nonrecursive optimization. The modifiable object is an inspectable strategy/policy—not foundation-model weights, external permissions, or the evaluation system. Confirmation requires independent task custody, multiple seeds, matched budgets, blind evaluation, and coverage-aware metrics. See [the protocol](experiments/RSI-EVAL-002/PROTOCOL.md).
 
-The evaluation will use frozen tasks, blinded scoring where feasible, independent adjudication, preregistered metrics, and explicit reporting of negative results. Agreement is not ground truth.
+**Status: DESIGN / NOT FROZEN / NOT APPROVED FOR CONFIRMATORY EXECUTION / NOT RUN.** The historical RSI-SYNTH-001 PASS remains unchanged. The retrospective Abstention Trap analysis showed why answerable recall, coverage, and strong conventional comparators are mandatory. No general RSI or AGI result is claimed.
+
+## Supporting work
+
+NEWKIN-EPI-001 supplies candidate methods for independent assessment, adversarial challenge, evidence provenance, and disagreement preservation. It is the second experiment priority and an enabling epistemic control—not a replacement for direct RSI evaluation.
 
 ## Status vocabulary
 
