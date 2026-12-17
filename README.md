@@ -45,6 +45,12 @@ The first ASI experiment tests whether a bounded recursive procedure that modifi
 
 **Status: DESIGN / NOT FROZEN / NOT APPROVED FOR CONFIRMATORY EXECUTION / NOT RUN.** The historical RSI-SYNTH-001 PASS remains unchanged. The retrospective Abstention Trap analysis showed why answerable recall, coverage, and strong conventional comparators are mandatory. No general RSI or AGI result is claimed.
 
+## Existing RSI implementation — retain and build on it
+
+The programme's implementation foundation is the existing [enuminous/RSI repository](https://github.com/enuminous/RSI), which contains the MillieComplex recursive strategy-improvement prototype, runnable CLI, deterministic replay and verification commands, archived synthetic demonstration, tests, and the frozen RSI-SYNTH-001 v1.0.0 protocol. RSI-EVAL-002 is the next research/evaluation protocol; it is **not a replacement repository and not a rewrite of that implementation**.
+
+The existing RSI-SYNTH-001 results and artifacts remain intact. RSI-EVAL-002 should reuse and extend the existing code where appropriate, while introducing the stronger comparator arms, coverage-aware outcomes, independent task custody, and confirmation controls specified in its protocol. Changes to the RSI implementation belong in `enuminous/RSI`, with versioned interfaces and provenance recorded here in ASI.
+
 ## Supporting work
 
 NEWKIN-EPI-001 supplies candidate methods for independent assessment, adversarial challenge, evidence provenance, and disagreement preservation. It is the second experiment priority and an enabling epistemic control—not a replacement for direct RSI evaluation.
