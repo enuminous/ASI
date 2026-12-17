@@ -16,6 +16,10 @@ This is a minimal operational RSI test. The modifiable object is an inspectable 
 
 The protocol controls for the Abstention Trap through answerable recall, coverage, false assertions, matched-budget comparators, independent task custody, multiple seeds, and blind confirmation. Numeric thresholds remain unapproved pending power analysis and independent review.
 
+## Existing implementation foundation — enuminous/RSI
+
+[enuminous/RSI](https://github.com/enuminous/RSI) is the existing MillieComplex implementation repository. It contains the executable synthetic demonstration and frozen RSI-SYNTH-001 protocol. Preserve it as the implementation source of truth; do not duplicate or silently replace it inside ASI. RSI-EVAL-002 is the successor evaluation design, to be implemented by extending the existing repo under a separately versioned protocol and experiment record.
+
 ## EXP-002 — NEWKIN-EPI-001: Epistemic Reliability
 
 **Status:** DESIGN / EXISTING PROTOTYPE ARTIFACTS / NOT RUN AS A CONFIRMATORY MULTI-MODEL STUDY
