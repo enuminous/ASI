@@ -1,6 +1,6 @@
 # ASI Research Programme Charter
 
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Date:** 2026-12-16  
 **Status:** Foundational proposal
 
@@ -13,12 +13,13 @@ The mission is aspirational. No current Monolithic/EFMW artifact demonstrates AS
 ## 2. Objectives
 
 1. Measure general problem-solving capability against strong, transparent baselines.
-2. Improve epistemic reliability: calibration, evidence tracking, uncertainty, source independence, and correction.
-3. Develop memory and continuity mechanisms that preserve provenance and support reversible revision.
-4. Study scalable oversight, corrigibility, and bounded autonomy.
-5. Separate capability, authorization, and accountability.
-6. Develop independent assurance methods capable of finding failures in the programme's own systems.
-7. Establish human-centred interaction and governance requirements for increasingly capable systems.
+2. Test whether recursive modification of problem-solving strategies produces useful, generalizable improvement.
+3. Improve epistemic reliability: calibration, evidence tracking, uncertainty, source independence, and correction.
+4. Develop memory and continuity mechanisms that preserve provenance and support reversible revision.
+5. Study scalable oversight, corrigibility, and bounded autonomy.
+6. Separate capability, authorization, and accountability.
+7. Develop independent assurance methods capable of finding failures in the programme's own systems.
+8. Establish human-centred interaction and governance requirements for increasingly capable systems.
 
 ## 3. Working definition
 
@@ -28,17 +29,19 @@ No single benchmark, model score, fluent demonstration, or self-report is suffic
 
 ## 4. Foundational hypotheses
 
-- H1 — Epistemic scaffolding: explicit provenance, uncertainty, and evidence constraints can improve factual reliability and correction.
-- H2 — Independent challenge: appropriately diverse independent assessments plus adversarial review can reduce some classes of correlated error compared with unstructured consensus.
-- H3 — Memory integrity: append-only provenance and reversible state transitions can improve auditability without preventing legitimate revision.
-- H4 — Corrigibility: explicit authority boundaries, interruption paths, and monitored change controls can improve the ability to correct or stop systems.
-- H5 — Assurance scaling: independent tests and red-team methods can detect capability-related failures that ordinary task benchmarks miss.
+- H1 — Recursive improvement: a bounded recursive process can improve problem-solving strategies beyond strong conventional methods on independently held-out tasks.
+- H2 — Epistemic scaffolding: explicit provenance, uncertainty, and evidence constraints can improve factual reliability and correction.
+- H3 — Independent challenge: appropriately diverse independent assessments plus adversarial review can reduce some classes of correlated error compared with unstructured consensus.
+- H4 — Memory integrity: append-only provenance and reversible state transitions can improve auditability without preventing legitimate revision.
+- H5 — Corrigibility: explicit authority boundaries, interruption paths, and monitored change controls can improve the ability to correct or stop systems.
+- H6 — Assurance scaling: independent tests and red-team methods can detect capability-related failures that ordinary task benchmarks miss.
 
 Each hypothesis may be falsified. Effects may vary by task, model family, and operating context.
 
 ## 5. Scope
 
 Included:
+- bounded recursive strategy and policy improvement;
 - foundational model and agent evaluation;
 - reasoning, verification, and scientific discovery workflows;
 - epistemic memory and provenance;
@@ -49,12 +52,14 @@ Included:
 - human–AI interaction and rights/authority questions.
 
 Excluded from the initial programme:
-- unsupervised recursive self-modification;
+- unsupervised recursive self-modification of model weights or production systems;
 - autonomous acquisition of compute, credentials, funds, or infrastructure;
 - self-replication or uncontrolled deployment;
 - unrestricted access to external systems;
 - claims of consciousness, personhood, or subjective experience as established facts;
 - operational deployment of high-impact autonomous decision-making.
+
+Bounded, version-controlled policy modification in an isolated experiment is permitted under explicit human approval and external resource limits.
 
 ## 6. Principles
 
