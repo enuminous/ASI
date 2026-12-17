@@ -4,10 +4,10 @@
 
 - **Repository:** `enuminous/ASI`
 - **Programme status:** Foundational charter and research plan
-- **Version:** 0.1.0
+- **Version:** 0.2.0
 - **Initiated:** 2026-12-16
 - **Stewardship:** Monolithic LLC / EFMW research
-- **Conceptual relationships:** Integrates selected research directions from EFMW, NEWKIN-EPI-001, ORION, TriSphere, Principals, and related work. Their authorship and provenance remain distinct.
+- **Conceptual relationships:** Integrates selected research directions from EFMW, RSI/MillieComplex, NEWKIN-EPI-001, ORION, TriSphere, Principals, and related work. Their authorship and provenance remain distinct.
 
 > **North star:** Develop and rigorously evaluate the scientific, technical, and governance foundations for systems that could exceed human capabilities across a broad range of domains while remaining understandable, corrigible, evidence-responsive, and accountable.
 
@@ -73,7 +73,10 @@ No status is upgraded by rhetoric, model consensus, or publication alone.
 ├── RESEARCH_STANDARDS.md
 ├── SAFETY_CASE.md
 └── experiments/
-    └── README.md
+    ├── README.md
+    └── RSI-EVAL-002/
+        ├── PROTOCOL.md
+        └── DECISION-RECORD.md
 ```
 
 ## Attribution and provenance
