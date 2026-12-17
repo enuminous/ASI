@@ -1,84 +1,49 @@
 # Research Roadmap
 
-**Version:** 0.1.0 | **Status:** proposed staged plan
+**Version:** 0.2.0 | **Status:** proposed staged plan
 
 Milestones are evidence gates, not calendar promises. Progression requires passing the stated gate; a failed gate triggers revision or pause.
 
-## Phase 0 — Programme integrity
+## Phase 0 — Programme integrity and RSI protocol freeze
 
-**Goal:** establish the research operating system.
+Establish charter, architecture, workstream register, claim ledger, provenance rules, threat model, risk register, preregistration, independent review, and reproducible templates.
 
-Deliverables:
-- charter, architecture, workstream register, claim ledger;
-- provenance and attribution rules;
-- threat model and risk register;
-- preregistration and independent-review procedure;
-- reproducible repository and experiment templates.
+**Gate:** RSI-EVAL-002 protocol frozen and externally timestamped; independent custodian appointed; Suite H and scoring plan sealed; conventional comparators and budgets predeclared; independent reviewer confirms no public holdout reuse.
 
-Gate: independent reviewer can trace programme claims to sources and distinguish implemented, tested, replicated, and proposed work.
+## Phase 1 — RSI-EVAL-002: bounded recursive self-improvement
 
-## Phase 1 — Epistemic reliability pilot
+Test whether iterative modification and reuse of an inspectable problem-solving strategy yields useful held-out improvements beyond strong conventional alternatives.
 
-**Goal:** test whether structured independent challenge improves answer quality.
+Compare frozen baseline, recursive improvement, matched-budget random search, conventional nonrecursive optimization, and coverage/ceiling controls. Synthetic tasks are for mechanism debugging only; confirmation requires independently curated, sealed evidence families.
 
-Build on NEWKIN-EPI-001. Compare single-model, independent multi-model, and multi-model-plus-adversarial-review conditions using frozen task packets.
+**Gate:** usefulness and false-assertion limits met; matched-budget advantage over strongest conventional comparator; multiple seeds; blind confirmation; independent replay. If performance improves over baseline but not over conventional optimization, report improvement without an RSI-specific advantage.
 
-Gate: preregistered evaluation; blinded or independent adjudication; transparent baselines; uncertainty and failure analysis; repeatable artifacts. No claim of benefit unless measured against baseline with uncertainty intervals.
+## Phase 2 — Verification-grounded improvement
 
-## Phase 2 — Verification-grounded reasoning
+Connect candidate strategy changes to executable checks and formal verification where applicable. Gate: independently reproduced improvements on held-out tasks without unacceptable reliability, cost, or safety regression.
 
-**Goal:** connect model-generated reasoning to executable checks and formal verification where applicable.
+## Phase 3 — Epistemic reliability (NEWKIN-EPI-001)
 
-Deliverables: task-specific verification harnesses; theorem/proof replay where suitable; source-grounded answer checks; adversarial test suites; calibrated abstention.
+Test whether independent assessment, preserved disagreement, and structured adversarial challenge improve correctness and evidence quality. Existing NEWKIN prototype supports this phase; it is not a substitute for direct RSI evaluation.
 
-Gate: independently reproduced improvements on held-out tasks without unacceptable regression in latency, cost, or other safety metrics.
+## Phase 4 — Memory, continuity, and correction
 
-## Phase 3 — Memory, continuity, and correction
+Test whether provenance-preserving memory improves long-horizon reliability, correction, and rollback without silent historical erasure.
 
-**Goal:** test whether provenance-preserving memory improves long-horizon reliability and correction.
+## Phase 5 — Bounded agency and oversight
 
-Deliverables: versioned memory records; contradiction handling; explicit supersession/revocation; retrieval provenance; privacy and retention controls; recovery and rollback tests.
+Evaluate increasingly capable agents in constrained environments with least privilege, approval checkpoints, interruption, and recovery. No unrestricted autonomy.
 
-Gate: demonstrate correction without silent erasure, bounded stale-memory propagation, and auditable reconstruction of material decisions.
+## Phase 6 — Integrated system evaluation
 
-## Phase 4 — Bounded agency and oversight
+Integrate capability, epistemics, memory, verification, and bounded agency. Independent evaluation across diverse domains, adversarial conditions, and distribution shifts. Unresolved critical risks block release.
 
-**Goal:** evaluate increasingly capable agents in constrained environments.
+## Phase 7 — Frontier capability research
 
-Deliverables: least-privilege tool gateway; scoped action authorization; approval checkpoints; immutable action records; interrupt/stop/rollback tests; simulated adversarial operators and compromised tools.
-
-Gate: independent red-team assessment demonstrates reliable enforcement of scope, interruption, and recovery under the tested threat model. No unrestricted real-world autonomy.
-
-## Phase 5 — Integrated system evaluation
-
-**Goal:** integrate capability, epistemics, memory, verification, and bounded agency.
-
-Deliverables: end-to-end benchmark suite; capability and safety case; independent audit; incident simulations; deployment and rollback plan.
-
-Gate: independent evaluation across diverse domains, adversarial conditions, and distribution shifts. Unresolved critical risks block release.
-
-## Phase 6 — Frontier capability research
-
-**Goal:** study whether the integrated methods support broader and more capable problem solving.
-
-Research questions:
-- How does performance generalize beyond benchmark distributions?
-- Can the system discover useful new abstractions and validate them?
-- Does oversight remain effective as capability and autonomy increase?
-- How do we detect deceptive, strategically compliant, or unanticipated behavior?
-- Which guarantees scale, and which fail under capability growth?
-
-Gate: domain-expert review, independent replication, security review, and updated safety case before any increase in operational authority.
+Study generalization, discovery of useful abstractions, oversight under increasing capability, deceptive or strategically compliant behaviour, and which guarantees scale.
 
 ## Stop / pause conditions
 
-Pause the relevant workstream when:
-- evidence indicates loss of control or reliable interruption;
-- unauthorized access, exfiltration, or action occurs;
-- evaluation integrity is compromised;
-- critical vulnerabilities remain unmitigated;
-- model behaviour materially exceeds the tested operating envelope;
-- provenance or audit records are corrupted;
-- an independent reviewer identifies an unresolved critical hazard.
+Pause when there is loss of control or reliable interruption; unauthorized access or action; compromised evaluation integrity; unmitigated critical vulnerabilities; behaviour outside the tested envelope; corrupted provenance; or an unresolved critical hazard identified by independent review.
 
 A pause is a successful safety response, not a programme failure.
