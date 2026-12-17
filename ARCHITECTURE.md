@@ -6,7 +6,7 @@
 
 The programme studies a layered system. The layers are research domains, not a claim that a single integrated implementation exists.
 
-1. **Capability and cognition** — models, tools, planning, reasoning, scientific and technical problem solving.
+1. **Capability and cognition** — models, tools, planning, reasoning, scientific and technical problem solving, and bounded recursive strategy improvement.
 2. **Epistemic control** — claims, evidence, uncertainty, provenance, disagreement, calibration, and correction.
 3. **Memory and continuity** — versioned memory, identity records, temporal consistency, source lineage, and reversible updates.
 4. **Verification and assurance** — formal methods, test harnesses, adversarial evaluation, independent replication, and monitoring.
@@ -38,11 +38,13 @@ The control plane must not depend solely on the model it governs.
 | Agent → Agent | Messages preserve origin, uncertainty, and independence; copied outputs are not independent evidence. |
 | System → Evaluator | Evaluators receive frozen tasks, scoring rules, artifacts, and sufficient access to reproduce results. |
 | System → Operator | Operators can inspect state, constrain actions, interrupt, and recover. |
+| RSI loop → External gate | Candidate changes cannot alter the evaluator, task labels, resource cap, or permission boundary. |
 | Release → Governance | Release decisions require evidence, risk review, accountable approvers, and rollback criteria. |
 
 ## Research lineage
 
 - **EFMW:** candidate formal assurance and bounded verification methods.
+- **RSI / MillieComplex:** bounded recursive strategy improvement; current synthetic demonstration does not modify foundation-model weights or establish AGI.
 - **Monolithic Zoo:** adversarial test families and reproducibility practices.
 - **NEWKIN-EPI-001:** epistemic ledger, independent assessment, adversarial challenge, and cross-system convergence protocol.
 - **Principals:** proposed authority and accountability framework for autonomous agents.
@@ -51,7 +53,7 @@ The control plane must not depend solely on the model it governs.
 
 ## Dependency logic
 
-Capability research may proceed in parallel with epistemic and assurance research. Increased autonomy is gated on demonstrated control, security, and correction properties. Memory persistence is gated on provenance, access control, deletion/retention policy, and recovery tests. Integration is gated on component-level tests and independent system-level evaluation.
+Capability and RSI research may proceed in parallel with epistemic and assurance research. Increased autonomy is gated on demonstrated control, security, and correction properties. Memory persistence is gated on provenance, access control, deletion/retention policy, and recovery tests. Integration is gated on component-level tests and independent system-level evaluation.
 
 ## Non-equivalences
 
