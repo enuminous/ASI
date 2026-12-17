@@ -5,7 +5,7 @@ Each workstream must maintain a scoped plan, owner, dependencies, risk register,
 ## WS-01 — Capability and General Reasoning
 
 **Question:** Which methods improve broad problem-solving ability and transfer?  
-**Starting point:** benchmark and task evaluations; scientific/technical reasoning workflows.  
+**Starting point:** RSI-EVAL-002; RSI/MillieComplex bounded recursive strategy improvement; capability benchmarks.  
 **Measures:** held-out task performance, transfer, calibration, robustness, cost, latency, reproducibility.  
 **Boundary:** no capability claim from cherry-picked demonstrations.
 
@@ -58,4 +58,4 @@ Each workstream must maintain a scoped plan, owner, dependencies, risk register,
 
 ## Initial sequencing
 
-Immediate priority: WS-02, WS-03, and WS-08 establish measurable evidence foundations. WS-01 runs in parallel with frozen baselines. WS-04 develops provenance and memory tests. WS-05 remains simulation-first and permission-bounded. WS-06 preserves ORION source lineage while testing clearly scoped interaction hypotheses. WS-07 reviews all workstreams.
+Immediate priority: WS-01 (RSI-EVAL-002), with WS-03 and WS-08 providing verification and independent assurance. WS-02 (NEWKIN-EPI-001) supplies epistemic controls for RSI and follows as the second experiment priority. WS-04 develops provenance and memory tests. WS-05 remains simulation-first and permission-bounded. WS-06 preserves ORION source lineage while testing clearly scoped interaction hypotheses. WS-07 reviews all workstreams.
